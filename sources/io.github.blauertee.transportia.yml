@@ -1,9 +1,9 @@
 # Written by blauertee/transportia's nightly workflow. Do not edit by hand.
 repo: blauertee/transportia
-tag: "v1.0.4-dev.36"
-commit: "d112c25f6f0d3805c3fdf831ef809da6d9535e3b"
+tag: "v1.0.5-dev.37"
+commit: "c4bd4ff6a0920a01bff68f991c0f4668bcf0a2dc"
 apks:
   - name: "transportia-arm64-v8a.apk"
-    sha256: "6854e93aa4366e0eea8f647e1428ec6ac5eef792c6d65c01d47620c48839bd0f"
+    sha256: "f3c19ee2ef730d806071088f4e7823789a500da947d2d2d1dff570099c57b8a7"
   - name: "transportia-armeabi-v7a.apk"
-    sha256: "45f7aeedd934776c48824b339d22a9eae586b471f2cbfae228a88b0af1cd65e3"
+    sha256: "aeb3cedba4ba4550261656aafa31461e8a4d69e213be9c90b89c9b1df5ad21fd"
