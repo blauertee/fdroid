@@ -33,7 +33,8 @@ cp "$checkout/assets/icon.png" "$work/fdroid/icon.png"
 umask 022
 
 # Relative paths: fetch_sources.py reads their git history.
-python3 scripts/fetch_sources.py --sources sources --metadata metadata \
+# It completes the copied metadata with each app's stable version.
+python3 scripts/fetch_sources.py --sources sources --metadata "$work/fdroid/metadata" \
   --out "$work/fdroid/repo" --expected "$work/expected.json" \
   --listings "$work/fdroid/build"
 
