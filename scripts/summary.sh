@@ -35,8 +35,8 @@ echo "$fingerprint" > "$fingerprint_file"
   echo
   echo "Add repo: <$repo_url?fingerprint=$fingerprint>"
   echo
-  echo "| App | Tag | versionCodes |"
-  echo "|---|---|---|"
+  echo "| App | Tag | Channel | versionCodes |"
+  echo "|---|---|---|---|"
   jq -r 'to_entries[] | .key as $app | .value[]
-    | "| \($app) | \(.tag) | \(.versionCodes | join(", ")) |"' "$expected"
+    | "| \($app) | \(.tag) | \(.channel) | \(.versionCodes | join(", ")) |"' "$expected"
 } >> "$out"
